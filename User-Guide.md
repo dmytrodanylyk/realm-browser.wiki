@@ -27,18 +27,22 @@ RealmBrowser.getInstance().addRealmModel(User.class, Address.class,
 
 **Step 2**
 
+**Database list**
+
 ![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/file-list.png)
 
 If you want to see all your databases launch `RealmFilesActivity`.
 
 ```java
-RealmFilesActivity.start(activity); // activity - any of your activity
+RealmFilesActivity.start(this); // this - any of your activity
 ```
+
+**Table list**
 
 ![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/model-list.png)
 
 If you want to see all your table list launch `RealmModelsActivity`.
 
 ```java
-RealmModelsActivity.start(this, "db10"); // activity - any of your activity, db10 - name of database
+RealmModelsActivity.start(this, "db10"); // this - any of your activity, db10 - name of database
 ```
