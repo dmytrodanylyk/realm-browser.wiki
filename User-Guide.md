@@ -55,4 +55,8 @@ When you click on one of your tables you should see list of data.
 
 ![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/user-list-wrap.png)
 
-By default all rows are single line, if you want to change this, click on three dot menu, go to `Settings` and check `Wrap text inside column`
+By default all rows are single line, if you want to change this, click on three dot menu, go to `Settings` and check `Wrap text inside column`.
+
+![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/column-list.png)
+
+You can see no more then 3 columns at a time, to change which columns to display, click on three dot menu, go to `Select Column`, and check columns to display.
