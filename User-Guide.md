@@ -16,7 +16,7 @@ dependencies {
 
 Sample below is available in [sample project](https://github.com/dmytrodanylyk/realm-browser/tree/master/app)
 
-**Step 1**
+**Initialize Realm Browser**
 
 Add all classes which you want to see in Realm Browser using method below. Those classes must extend `RealmObject`.
 
@@ -24,8 +24,6 @@ Add all classes which you want to see in Realm Browser using method below. Those
 RealmBrowser.getInstance().addRealmModel(User.class, Address.class,
                 RealmString.class, Contact.class);
 ```
-
-**Step 2**
 
 **Database list**
 
