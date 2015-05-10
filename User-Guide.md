@@ -24,3 +24,13 @@ Add all classes which you want to see in Realm Browser using method below. Those
 RealmBrowser.getInstance().addRealmModel(User.class, Address.class,
                 RealmString.class, Contact.class);
 ```
+
+**Step 2**
+
+![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/file-list.png)
+
+If you want to see all your databases launch `RealmFilesActivity`.
+
+```java
+RealmFilesActivity.start(activity); // activity - any of your activity
+```
