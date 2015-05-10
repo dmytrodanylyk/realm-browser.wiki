@@ -10,6 +10,17 @@ dependencies {
 }
 ```
 
+**Note:** Realm Browser must be launched from your application
+
 ### Usage
 
-Samples below is available in [sample project](https://github.com/dmytrodanylyk/realm-browser/tree/master/app)
+Sample below is available in [sample project](https://github.com/dmytrodanylyk/realm-browser/tree/master/app)
+
+**Step 1**
+
+Initialize Realm Browser model list using method below. Those are all classes which you want to see in Realm Browser. This classes must extends `RealmObject`.
+
+```java
+RealmBrowser.getInstance().addRealmModel(User.class, Address.class,
+                RealmString.class, Contact.class);
+```
