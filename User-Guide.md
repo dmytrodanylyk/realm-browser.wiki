@@ -26,7 +26,6 @@ RealmBrowser.getInstance().addRealmModel(User.class, Address.class,
 ```
 
 **Database list**
-
 ![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/file-list.png)
 
 If you want to see all your databases launch `RealmFilesActivity`.
@@ -36,7 +35,6 @@ RealmFilesActivity.start(this); // this - any of your activity
 ```
 
 **Table list**
-
 ![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/model-list.png)
 
 If you want to see all your table list launch `RealmModelsActivity`.
@@ -52,11 +50,16 @@ RealmModelsActivity.start(this, "db10"); // this - any of your activity, db10 - 
 When you click on one of your tables you should see list of data.
 
 **Text Wrapping**
-
 ![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/user-list-wrap.png)
 
 By default all rows are single line, if you want to change this, click on three dot menu, go to `Settings` and check `Wrap text inside column`.
 
+**Columns to display**
 ![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/column-list.png)
 
 You can see no more then 3 columns at a time, to change which columns to display, click on three dot menu, go to `Select Column`, and check columns to display.
+
+**Relationships**
+![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/contact-list.png)
+
+When your row item represent list of data, e.g. `User` contains `RealmList<Contact>`. You can click on `RealmList<Contact>` row item to open table which will display list of `Contact` related to `User`.
