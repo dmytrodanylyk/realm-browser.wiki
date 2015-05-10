@@ -18,7 +18,7 @@ Sample below is available in [sample project](https://github.com/dmytrodanylyk/r
 
 **Step 1**
 
-Initialize Realm Browser model list using method below. Those are all classes which you want to see in Realm Browser. This classes must extends `RealmObject`.
+Add all classes which you want to see in Realm Browser using method below. Those classes must extend `RealmObject`.
 
 ```java
 RealmBrowser.getInstance().addRealmModel(User.class, Address.class,
