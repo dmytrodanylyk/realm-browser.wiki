@@ -44,3 +44,9 @@ If you want to see all your table list launch `RealmModelsActivity`.
 ```java
 RealmModelsActivity.start(this, "db10"); // this - any of your activity, db10 - name of database
 ```
+
+**Table data list**
+
+![](https://raw.githubusercontent.com/dmytrodanylyk/realm-browser/dev/screenshots/user-list.png)
+
+When you click on one of your tables you should see list of data.
