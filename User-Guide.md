@@ -6,7 +6,7 @@ The lib is available on Maven Central, you can find it with [Gradle, please]
 
 ```gradle
 dependencies {
-    compile 'com.github.dmytrodanylyk.realm-browser:library:0.0.1'
+    compile 'com.github.dmytrodanylyk.realm-browser:library:0.0.2'
 }
 ```
 
